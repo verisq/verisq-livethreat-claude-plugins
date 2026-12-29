@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "verisq-livethreat-intelligence": { "type": "http", "url": "https://mcp.verisq.ai/intelligence/mcp" }
+  }
+}

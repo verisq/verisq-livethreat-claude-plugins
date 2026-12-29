@@ -1,0 +1,30 @@
+# Validates the marketplace and every plugin on each push. This repo is published as-is (no secrets, no data, no build).
+name: ci
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Secret scan
+        run: python3 tools/secret-scan.py .
+      - name: claude plugin validate
+        run: |
+          set -euo pipefail
+          npm install -g @anthropic-ai/claude-code --no-audit --no-fund >/dev/null
+          claude plugin validate .
+          for d in verisq-livethreat-*/; do claude plugin validate "$d"; done
+      - name: Every plugin points at mcp.verisq.ai over https
+        run: |
+          set -euo pipefail
+          for f in verisq-livethreat-*/.mcp.json; do grep -q '"url": "https://mcp.verisq.ai/' "$f" || { echo "$f does not point at https://mcp.verisq.ai"; exit 1; }; done
