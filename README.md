@@ -18,4 +18,4 @@ Three read-only plugins, each backed by a connector at `https://mcp.verisq.ai`:
 In Claude on the web, desktop or mobile, add the connector URL under Customize > Connectors > Add custom connector.
 
 This repository holds no secrets and no data. It must be public before the plugins are listed in the directory.
-Each plugin's README carries its example prompts; `LICENSE` in each folder is a placeholder pending counsel's review.
+Each plugin's README carries its example prompts; `LICENSE` in each folder is the Verisq LiveThreat™ Plugin License 1.0: free to install and use with Claude, rights otherwise reserved.

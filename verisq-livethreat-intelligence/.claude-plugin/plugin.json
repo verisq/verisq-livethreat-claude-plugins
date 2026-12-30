@@ -1,7 +1,7 @@
 {
   "name": "verisq-livethreat-intelligence",
   "displayName": "Verisq LiveThreat™ Intelligence",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "description": "Recent breaches, vulnerabilities and security advisories, checked against the vendors and products you name.",
   "author": { "name": "Verisq AI", "url": "https://verisq.ai" },
   "homepage": "https://verisq.ai/intelligence",
