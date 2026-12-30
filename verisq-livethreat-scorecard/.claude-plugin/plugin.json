@@ -1,7 +1,7 @@
 {
   "name": "verisq-livethreat-scorecard",
   "displayName": "Verisq LiveThreat™ Vendor Scorecard",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Look up a vendor's outside-in security grade by domain and compare up to ten vendors side by side.",
   "author": { "name": "Verisq AI", "url": "https://verisq.ai" },
   "homepage": "https://verisq.ai/hub-vendor-risk",

@@ -9,6 +9,7 @@ Call `get_vendor_scorecards` once with all domains, up to ten. Split longer list
 
 ## Reading the results
 
+- Always include the disclaimer the tool returns, next to the grade: the rating is built from publicly available OSINT data, nothing was scanned, and linking addresses to the company is unconfirmed until the company validates it. Keep its meaning; do not drop or soften it.
 - Grades run A to F and ratings 250 to 900, higher is better.
 - Small rating differences within one grade are not meaningful. Do not pick a winner on them.
 - Mention a large drop since the earlier score, with its date. Not every vendor has one.

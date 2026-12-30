@@ -16,6 +16,8 @@ Look up a vendor's outside-in security grade in Claude, and compare up to ten ve
 
 ## What a grade means
 
+Every grade is built from publicly available internet data (OSINT). Nothing is scanned, tested or logged into, and linking addresses and findings to a company is unconfirmed until that company validates it. Each answer carries this disclaimer.
+
 Ratings run from 250 to 900 and map to grades A to F. They reflect internet-facing signals on the scoring date. They work alongside questionnaires and evidence review, and a low grade does not mean a breach happened. This plugin shows the summary only, not findings, and does not start scans.
 
 ## Data

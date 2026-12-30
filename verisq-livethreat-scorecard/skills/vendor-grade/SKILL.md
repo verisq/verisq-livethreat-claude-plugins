@@ -21,6 +21,7 @@ Ratings run from 250 to 900, higher is better.
 
 ## Reading the result
 
+- Always include the disclaimer the tool returns, next to the grade: the rating is built from publicly available OSINT data, nothing was scanned, and linking addresses to the company is unconfirmed until the company validates it. Keep its meaning; do not drop or soften it.
 - Give the grade, rating and scoring date together. Use the label as written, if there is one.
 - If the result includes a change, state the points and the start date. Do not guess what caused it. A drop is a reason to ask the vendor, not proof of a problem.
 - The tool returns a summary only. Do not suggest reasons for a grade or name specific weaknesses.
