@@ -2,16 +2,6 @@
 
 Ask Claude about recent breaches, vulnerabilities and security advisories, and check them against the vendors and products you use.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install verisq-livethreat-intelligence --marketplace verisq/verisq-livethreat-claude-plugins
-```
-
-In Claude, add it from the directory, or add the connector under Customize > Connectors with the address below.
-
 ## Try it
 
 - "Which breaches were reported this week?"

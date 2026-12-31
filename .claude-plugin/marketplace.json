@@ -11,44 +11,17 @@
     {
       "name": "verisq-livethreat-cve-feed",
       "source": "./verisq-livethreat-cve-feed",
-      "description": "See which vulnerabilities are being exploited, look up any CVE, and check the products you run.",
-      "category": "security",
-      "tags": [
-        "cve",
-        "vulnerability management",
-        "cisa kev",
-        "known exploited vulnerabilities",
-        "epss",
-        "nvd"
-      ]
+      "description": "See which vulnerabilities are being exploited, look up any CVE, and check the products you run."
     },
     {
       "name": "verisq-livethreat-intelligence",
       "source": "./verisq-livethreat-intelligence",
-      "description": "Recent breaches, vulnerabilities and security advisories, checked against the vendors and products you name.",
-      "category": "security",
-      "tags": [
-        "threat intelligence",
-        "data breach",
-        "breach news",
-        "ransomware",
-        "vulnerability news",
-        "security advisories"
-      ]
+      "description": "Recent breaches, vulnerabilities and security advisories, checked against the vendors and products you name."
     },
     {
       "name": "verisq-livethreat-scorecard",
       "source": "./verisq-livethreat-scorecard",
-      "description": "Look up a vendor's outside-in security grade by domain and compare up to ten vendors side by side.",
-      "category": "security",
-      "tags": [
-        "vendor risk",
-        "third-party risk",
-        "tprm",
-        "security rating",
-        "security scorecard",
-        "vendor security assessment"
-      ]
+      "description": "Look up a vendor's outside-in security grade by domain and compare up to ten vendors side by side."
     }
   ]
 }

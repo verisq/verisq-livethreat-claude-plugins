@@ -2,16 +2,6 @@
 
 Look up a vendor's outside-in security grade in Claude, and compare up to ten vendors at once.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install verisq-livethreat-scorecard --marketplace verisq/verisq-livethreat-claude-plugins
-```
-
-In Claude, add it from the directory, or add the connector under Customize > Connectors with the address below.
-
 ## Try it
 
 - "What's the security grade for example.com?"
