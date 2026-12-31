@@ -1,10 +1,30 @@
 {
   "name": "verisq-livethreat-scorecard",
   "displayName": "Verisq LiveThreat™ Vendor Scorecard",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Look up a vendor's outside-in security grade by domain and compare up to ten vendors side by side.",
-  "author": { "name": "Verisq AI", "url": "https://verisq.ai" },
+  "author": {
+    "name": "Verisq AI",
+    "url": "https://verisq.ai"
+  },
   "homepage": "https://verisq.ai/hub-vendor-risk",
+  "repository": "https://github.com/verisq/verisq-livethreat-claude-plugins",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["vendor risk", "third-party risk", "security rating", "scorecard", "tprm"]
+  "keywords": [
+    "vendor risk",
+    "third-party risk",
+    "tprm",
+    "security rating",
+    "security scorecard",
+    "vendor security assessment",
+    "supplier risk",
+    "due diligence",
+    "attack surface",
+    "osint"
+  ],
+  "icon": "./icon-512.png",
+  "documentationUrl": "https://github.com/verisq/verisq-livethreat-claude-plugins/blob/main/verisq-livethreat-scorecard/README.md",
+  "supportUrl": "https://verisq.ai/contact",
+  "privacyPolicyUrl": "https://verisq.ai/privacy-policy",
+  "termsOfServiceUrl": "https://verisq.ai/standard-policies-1-1"
 }
