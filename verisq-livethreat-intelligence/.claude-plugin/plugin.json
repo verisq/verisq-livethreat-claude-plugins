@@ -1,10 +1,26 @@
 {
   "name": "verisq-livethreat-intelligence",
   "displayName": "Verisq LiveThreat™ Intelligence",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Recent breaches, vulnerabilities and security advisories, checked against the vendors and products you name.",
-  "author": { "name": "Verisq AI", "url": "https://verisq.ai" },
+  "author": {
+    "name": "Verisq AI",
+    "url": "https://verisq.ai"
+  },
   "homepage": "https://verisq.ai/intelligence",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["breach", "vulnerability", "cve", "advisory", "threat intelligence", "vendor risk"]
+  "keywords": [
+    "breach",
+    "vulnerability",
+    "cve",
+    "advisory",
+    "threat intelligence",
+    "vendor risk"
+  ],
+  "repository": "https://github.com/verisq/verisq-livethreat-claude-plugins",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/verisq/verisq-livethreat-claude-plugins/blob/main/verisq-livethreat-intelligence/README.md",
+  "supportUrl": "https://verisq.ai/contact",
+  "privacyPolicyUrl": "https://verisq.ai/privacy-policy",
+  "termsOfServiceUrl": "https://verisq.ai/standard-policies-1-1"
 }
