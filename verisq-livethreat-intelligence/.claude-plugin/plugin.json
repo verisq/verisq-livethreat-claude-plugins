@@ -1,6 +1,6 @@
 {
   "name": "verisq-livethreat-intelligence",
-  "displayName": "Verisq LiveThreat™ Intelligence",
+  "displayName": "Verisq LiveThreat™ Threat Intelligence",
   "version": "0.2.5",
   "description": "Recent breaches, vulnerabilities and security advisories, checked against the vendors and products you name.",
   "author": {

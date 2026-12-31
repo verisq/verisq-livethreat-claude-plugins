@@ -1,4 +1,4 @@
-# Verisq LiveThreat™ Intelligence
+# Verisq LiveThreat™ Threat Intelligence
 
 Ask Claude about recent breaches, vulnerabilities and security advisories, and check them against the vendors and products you use.
 
